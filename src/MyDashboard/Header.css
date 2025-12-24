@@ -1,0 +1,22 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* header css start */
+.css-rizt0-MuiTypography-root {
+    font-size: 0.875rem !important;
+}
+
+.css-1lw6ope-MuiButtonBase-root-MuiListItemButton-root a:hover,
+.css-1lw6ope-MuiButtonBase-root-MuiListItemButton-root:hover {
+    background-color: #2d2d91 !important;
+    color: white !important;
+}
+
+.Ty-heading {
+    color: #737F8B;
+}
+
+/* header css end*/
